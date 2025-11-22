@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PractZavd5/1.0.0": {
+        "runtime": {
+          "PractZavd5.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PractZavd5/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\renat\source\repos\PractZavd5\PractZavd5\bin\Debug\net8.0\PractZavd5.exe
+C:\Users\renat\source\repos\PractZavd5\PractZavd5\bin\Debug\net8.0\PractZavd5.deps.json
+C:\Users\renat\source\repos\PractZavd5\PractZavd5\bin\Debug\net8.0\PractZavd5.runtimeconfig.json
+C:\Users\renat\source\repos\PractZavd5\PractZavd5\bin\Debug\net8.0\PractZavd5.dll
+C:\Users\renat\source\repos\PractZavd5\PractZavd5\bin\Debug\net8.0\PractZavd5.pdb
+C:\Users\renat\source\repos\PractZavd5\PractZavd5\obj\Debug\net8.0\PractZavd5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\renat\source\repos\PractZavd5\PractZavd5\obj\Debug\net8.0\PractZavd5.AssemblyInfoInputs.cache
+C:\Users\renat\source\repos\PractZavd5\PractZavd5\obj\Debug\net8.0\PractZavd5.AssemblyInfo.cs
+C:\Users\renat\source\repos\PractZavd5\PractZavd5\obj\Debug\net8.0\PractZavd5.csproj.CoreCompileInputs.cache
+C:\Users\renat\source\repos\PractZavd5\PractZavd5\obj\Debug\net8.0\PractZavd5.dll
+C:\Users\renat\source\repos\PractZavd5\PractZavd5\obj\Debug\net8.0\refint\PractZavd5.dll
+C:\Users\renat\source\repos\PractZavd5\PractZavd5\obj\Debug\net8.0\PractZavd5.pdb
+C:\Users\renat\source\repos\PractZavd5\PractZavd5\obj\Debug\net8.0\PractZavd5.genruntimeconfig.cache
+C:\Users\renat\source\repos\PractZavd5\PractZavd5\obj\Debug\net8.0\ref\PractZavd5.dll
